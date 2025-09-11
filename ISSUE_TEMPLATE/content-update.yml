@@ -1,0 +1,18 @@
+name: Content Update
+description: Request updates to text, images, or documentation
+title: "[Content]: "
+labels: [content]
+body:
+  - type: textarea
+    id: what-to-change
+    attributes:
+      label: What needs updating?
+      placeholder: Page title, copy text, image, etc.
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Provide the updated content, file, or instructions.

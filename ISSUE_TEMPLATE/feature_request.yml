@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest a new feature or enhancement
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What’s your idea?
+      description: Explain the feature or improvement.
+      placeholder: I’d like…
+    validations:
+      required: true
+
+  - type: textarea
+    id: benefit
+    attributes:
+      label: Why would this help?
+      description: How will this benefit users or projects?
