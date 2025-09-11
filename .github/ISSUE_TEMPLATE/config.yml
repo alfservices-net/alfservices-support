@@ -1,4 +1,10 @@
 blank_issues_enabled: false
+
+description: >
+  👋 Welcome to ALF Services Support!  
+  Please select the issue type that best matches your request.  
+  This helps our team respond quickly and keep track of bugs, feature requests, and content updates.
+
 contact_links:
   - name: ALF Services Support Email
     url: mailto:support@alfservices.net
