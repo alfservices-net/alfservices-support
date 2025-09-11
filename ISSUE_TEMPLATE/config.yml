@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: ALF Services Support Email
+    url: mailto:support@alfservices.net
+    about: If your issue involves sensitive information (like credentials or private data), please email us directly instead of opening a public issue.
